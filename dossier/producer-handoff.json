@@ -1,0 +1,891 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "URO-LOWER",
+  "assetId": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3",
+  "producer": "w80-p6-uro-lower-vesicourethral",
+  "scope": "Adult female lower urinary tract with bilateral anatomical distal and intramural ureters entering a continuous trigonal bladder, representative contiguous detrusor layers, Waldeyer sheath regions, smooth bladder-neck closure zone, a striated urethral sphincter, and actual open passage to the meatus.",
+  "openScope": "Synthetic teaching geometry with separately scoped fine fields for both UVJs and the urethral outlet. Whole-field margins are sampling clearances. One external shortcut stays sign-positive on the coarse lattice and is rejected by four actual tissue intersections. The registered coaptation changes only the selected outlet segment. Valve competence, pressure flow, dynamic continence, and clinical morphometry remain outside the verified scope. Clinical release remains held.",
+  "candidateRun": "canonical",
+  "memberKey": "outputs/adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.10d",
+  "primarySha256": "c3d2cc5fe9e11a317b7de7518690974548dc97eeea9cc7232ac0362a2d85e32d",
+  "selection": {
+    "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\selection.json",
+    "sha256": "8d2f4461c937b086b2ae09cc7e73601ef77b4242692e1c469a1f127c1707b6dc"
+  },
+  "canonicalFiles": {
+    "leaf": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.10d",
+      "sha256": "c3d2cc5fe9e11a317b7de7518690974548dc97eeea9cc7232ac0362a2d85e32d"
+    },
+    "field": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.sdfb",
+      "sha256": "84aa053d8bad440da60f999cc55e61e30d322eda8891418576a7d6d46a0fc5fc"
+    },
+    "bundle": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.hmc",
+      "sha256": "2d0eefbf5e01e8e5bdf0017bef909486dfd339123c90d1a099f95232cf6df949"
+    },
+    "elementVault": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\element.q42",
+      "sha256": "761f3900d149e74730e2b3ddf98ca78d713e43198833a17b42f506dfe25b8688"
+    },
+    "structureVault": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.q42",
+      "sha256": "da18c5e760756039ff389f7a5f57c2aeb66c37aaa3a9a75a74e83919078a8e19"
+    }
+  },
+  "threeViews": {
+    "front": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\preview\\front-view-assumed.png",
+      "sha256": "27a0922f216cdf164b567f22140bef58242b514aabd8621ce985c0739b90c027"
+    },
+    "side": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\preview\\side-view-assumed.png",
+      "sha256": "3fa7eb6456b02d9340fca9c58798286c6359f8bc38305d38fd816ab0703b08b7"
+    },
+    "threeQuarter": {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\preview\\three-quarter-view-assumed.png",
+      "sha256": "e3262217ecd424ddd8eba3aefc1d4908d306037fb6e37adbf15db5d9ac88012b"
+    }
+  },
+  "strictHmc": {
+    "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\strict\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.hmc",
+    "sha256": "2d0eefbf5e01e8e5bdf0017bef909486dfd339123c90d1a099f95232cf6df949"
+  },
+  "reopenMatch": true,
+  "nativeLeaf": {
+    "vertices": 11090,
+    "triangles": 22184,
+    "joints": 8,
+    "innerSdfbSha256": "84aa053d8bad440da60f999cc55e61e30d322eda8891418576a7d6d46a0fc5fc",
+    "holoSha256": "6142c9475ffb040eb480e796a691e574e9797f89207d05dbb4cbf1103a78a5fe",
+    "cbldSha256": "e878d31f419c2e3883fbb4ba6f7964ce04674ea0e58cd8243c4763149d2ce6c1"
+  },
+  "nativeBundle": {
+    "memberCount": 124,
+    "verifiedMemberBytes": 38584501,
+    "leafMember": "outputs/adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.10d",
+    "fieldMember": "outputs/adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.sdfb"
+  },
+  "sections": {
+    "outputs/sections/axial-trigone-ureteric-orifices.json": {
+      "member": "outputs/sections/axial-trigone-ureteric-orifices.json",
+      "memberSha256": "2e7b8405bc6c1cac687c4d7551aec2441dbc48c55284724b76db1469ef3c3cac",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.016
+      ],
+      "sourceSha256": "c3d2cc5fe9e11a317b7de7518690974548dc97eeea9cc7232ac0362a2d85e32d",
+      "sourceMember": "outputs/adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.10d",
+      "wallTriangles": 4552,
+      "lumenTriangles": 3774,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 0,
+          "index_count": 62127
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 1,
+          "index_count": 13656
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#open-exterior",
+          "surface_region": 2,
+          "index_count": 11322
+        }
+      ]
+    },
+    "outputs/sections/coronal-vesical-trigone-ureterovesical-junctions.json": {
+      "member": "outputs/sections/coronal-vesical-trigone-ureterovesical-junctions.json",
+      "memberSha256": "f49b99d82340c89846119e5b222825f01ebf10ede8e454615bab54cce733e754",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        0.017
+      ],
+      "sourceSha256": "c3d2cc5fe9e11a317b7de7518690974548dc97eeea9cc7232ac0362a2d85e32d",
+      "sourceMember": "outputs/adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.10d",
+      "wallTriangles": 3064,
+      "lumenTriangles": 4844,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 0,
+          "index_count": 83829
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 1,
+          "index_count": 9192
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#open-exterior",
+          "surface_region": 2,
+          "index_count": 14532
+        }
+      ]
+    },
+    "outputs/sections/left-intramural-uvj.json": {
+      "member": "outputs/sections/left-intramural-uvj.json",
+      "memberSha256": "f6a1060bd4cf568a99cec9ad9cd93bc763229af2d2dcf2fa383e6315e51e1a01",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.0226
+      ],
+      "sourceSha256": "8aca36da53984fc825b7309b37b7de476802c2b7da955dca5230d3826f03874f",
+      "sourceMember": "outputs/left-intramural-uvj.10d",
+      "wallTriangles": 886,
+      "lumenTriangles": 374,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 0,
+          "index_count": 30300
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 1,
+          "index_count": 2658
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#bilateral-intramural-ureterovesical-valvular-lumen",
+          "surface_region": 2,
+          "index_count": 1122
+        }
+      ]
+    },
+    "outputs/sections/midsagittal-bladder-neck-urethral-sphincters.json": {
+      "member": "outputs/sections/midsagittal-bladder-neck-urethral-sphincters.json",
+      "memberSha256": "824ce23c511bcbc10e03e10a726badac7565e381d0d77ef8cdf9ade3852697af",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sourceSha256": "c3d2cc5fe9e11a317b7de7518690974548dc97eeea9cc7232ac0362a2d85e32d",
+      "sourceMember": "outputs/adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.10d",
+      "wallTriangles": 4142,
+      "lumenTriangles": 0,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 0,
+          "index_count": 164844
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 1,
+          "index_count": 12426
+        }
+      ]
+    },
+    "outputs/sections/right-intramural-uvj.json": {
+      "member": "outputs/sections/right-intramural-uvj.json",
+      "memberSha256": "d84020ea8a1b049080476ba4dff8efb568fd29bec2ec8261ba67616a6a8e56dd",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.0226
+      ],
+      "sourceSha256": "e30a833a76a237f40d8cfd3dcda3ef955ac3d1e93e4ffc11bc92e2b598f5d234",
+      "sourceMember": "outputs/right-intramural-uvj.10d",
+      "wallTriangles": 900,
+      "lumenTriangles": 390,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 0,
+          "index_count": 29928
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 1,
+          "index_count": 2700
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#bilateral-intramural-ureterovesical-valvular-lumen",
+          "surface_region": 2,
+          "index_count": 1170
+        }
+      ]
+    },
+    "outputs/sections/transverse-external-sphincter.json": {
+      "member": "outputs/sections/transverse-external-sphincter.json",
+      "memberSha256": "85054e29faee7d6b767d401b084a97b37447a8c44440078f9a108252708fb5c5",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        0.0192
+      ],
+      "sourceSha256": "963553caca2b463aeb08c6f2fbcad221b1a58f01a8f793da00875d8b0476e2c8",
+      "sourceMember": "outputs/transverse-external-sphincter.10d",
+      "wallTriangles": 4682,
+      "lumenTriangles": 856,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 0,
+          "index_count": 76380
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 1,
+          "index_count": 14046
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#urethral-internal-external-sphincteric-lumen",
+          "surface_region": 2,
+          "index_count": 2568
+        }
+      ]
+    },
+    "outputs/sections/transverse-vesical-body.json": {
+      "member": "outputs/sections/transverse-vesical-body.json",
+      "memberSha256": "67f750bf8f88877ec22b6cd25e0485de22689855a01827a52776383a60907a2d",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        -0.044
+      ],
+      "sourceSha256": "23d25c62934130f3932aaf4c7b139c9ba2df937bb76f8d19444165aa79055c5d",
+      "sourceMember": "outputs/transverse-vesical-body.10d",
+      "wallTriangles": 3790,
+      "lumenTriangles": 9216,
+      "picks": [
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 0,
+          "index_count": 92082
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#detrusor-and-urethral-wall",
+          "surface_region": 1,
+          "index_count": 11370
+        },
+        {
+          "iri": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#vesical-detrusor-trigonal-urinary-lumen",
+          "surface_region": 2,
+          "index_count": 27648
+        }
+      ]
+    }
+  },
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#vesical-detrusor-trigonal-urinary-lumen": {
+      "mode": "enclosed",
+      "member": "outputs/sections/transverse-vesical-body.json",
+      "sourceSha256": "23d25c62934130f3932aaf4c7b139c9ba2df937bb76f8d19444165aa79055c5d",
+      "genuineLumenTriangles": 9216,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": [
+        {
+          "triangles": 9216,
+          "exactContourCentroids": 9216,
+          "areaMm2": 3948.8399143065403,
+          "excludedMaxContourDistanceMm": 0.0,
+          "gridPlaneDiagonalMm": 2.7008977840592348
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\registered-regional-and-rig-anchors.json",
+          "sha256": "e97029689cd5efdf61583aed4de8885e094dac729d1a5e0073bdea5625420eb5"
+        },
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\whole-native-routes.json",
+          "sha256": "f5a47ef617ea3eb3d4a3825d32acf68df11d8c4f77433cfbbb1826647c7452f0"
+        },
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\transverse-vesical-body-section-readback.json",
+          "sha256": "11f2b30031ff05f3ce015dae2726f7af874a37c34fff654f2249e79b5af16d08"
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#urethral-internal-external-sphincteric-lumen": {
+      "mode": "enclosed",
+      "member": "outputs/sections/transverse-external-sphincter.json",
+      "sourceSha256": "963553caca2b463aeb08c6f2fbcad221b1a58f01a8f793da00875d8b0476e2c8",
+      "genuineLumenTriangles": 856,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": [
+        {
+          "triangles": 856,
+          "exactContourCentroids": 856,
+          "areaMm2": 22.615229153602378,
+          "excludedMaxContourDistanceMm": 0.0,
+          "gridPlaneDiagonalMm": 0.7118215303744169
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\registered-regional-and-rig-anchors.json",
+          "sha256": "e97029689cd5efdf61583aed4de8885e094dac729d1a5e0073bdea5625420eb5"
+        },
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\whole-native-routes.json",
+          "sha256": "f5a47ef617ea3eb3d4a3825d32acf68df11d8c4f77433cfbbb1826647c7452f0"
+        },
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\transverse-external-sphincter-section-readback.json",
+          "sha256": "1ba2d3911b1be82f527977a27afcfd42c2f58de835429d5f7696df40443e1bec"
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3#bilateral-intramural-ureterovesical-valvular-lumen": {
+      "mode": "enclosed",
+      "member": "outputs/sections/left-intramural-uvj.json",
+      "sourceSha256": "8aca36da53984fc825b7309b37b7de476802c2b7da955dca5230d3826f03874f",
+      "genuineLumenTriangles": 374,
+      "excludedBoundaryTriangles": 0,
+      "offTargetComponents": 0,
+      "boundaryComparison": [
+        {
+          "triangles": 374,
+          "exactContourCentroids": 374,
+          "exactCentroidAreaMm2": 14.777309543593555,
+          "nativeAreaMm2": 14.77730954,
+          "centreMm": [
+            18.81423,
+            -21.158,
+            22.6
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\registered-regional-and-rig-anchors.json",
+          "sha256": "e97029689cd5efdf61583aed4de8885e094dac729d1a5e0073bdea5625420eb5"
+        },
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\whole-native-routes.json",
+          "sha256": "f5a47ef617ea3eb3d4a3825d32acf68df11d8c4f77433cfbbb1826647c7452f0"
+        },
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\left-intramural-uvj-selected-section-readback.json",
+          "sha256": "af40e1f6652e1b908b76e9453262220cc1661e12964eb737bba70fedccf08118"
+        },
+        {
+          "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\bilateral-uvj-boundary-comparison.json",
+          "sha256": "f4bfa53adf41e95533c7760a47422f7710cf5194eb9b26cd84d495debc15c6d5"
+        }
+      ],
+      "counterparts": [
+        {
+          "side": "right",
+          "mode": "enclosed",
+          "member": "outputs/sections/right-intramural-uvj.json",
+          "sourceSha256": "e30a833a76a237f40d8cfd3dcda3ef955ac3d1e93e4ffc11bc92e2b598f5d234",
+          "genuineLumenTriangles": 386,
+          "excludedBoundaryTriangles": 4,
+          "offTargetComponents": 0,
+          "boundaryComparison": [
+            {
+              "triangles": 390,
+              "exactContourCentroids": 386,
+              "exactCentroidAreaMm2": 14.92441158727851,
+              "nativeAreaMm2": 14.93783694,
+              "centreMm": [
+                -18.78754,
+                -21.15581,
+                22.6
+              ]
+            }
+          ],
+          "artifacts": [
+            {
+              "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\registered-regional-and-rig-anchors.json",
+              "sha256": "e97029689cd5efdf61583aed4de8885e094dac729d1a5e0073bdea5625420eb5"
+            },
+            {
+              "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\whole-native-routes.json",
+              "sha256": "f5a47ef617ea3eb3d4a3825d32acf68df11d8c4f77433cfbbb1826647c7452f0"
+            },
+            {
+              "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\right-intramural-uvj-selected-section-readback.json",
+              "sha256": "74e5e5de2a9a55113173723fc248dde519f8bc9b473a2af5384a96b77b4307dc"
+            },
+            {
+              "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\bilateral-uvj-boundary-comparison.json",
+              "sha256": "f4bfa53adf41e95533c7760a47422f7710cf5194eb9b26cd84d495debc15c6d5"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "coronal-vesical-trigone-ureterovesical-junctions": {
+      "member": "outputs/sections/coronal-vesical-trigone-ureterovesical-junctions.json",
+      "reason": "Exact primary in the shared anatomical frame. Registered transverse companions isolate the true local apertures."
+    },
+    "midsagittal-bladder-neck-urethral-sphincters": {
+      "member": "outputs/sections/midsagittal-bladder-neck-urethral-sphincters.json",
+      "reason": "Exact primary in the shared anatomical frame. Registered transverse companions isolate the true local apertures."
+    },
+    "axial-trigone-ureteric-orifices": {
+      "member": "outputs/sections/axial-trigone-ureteric-orifices.json",
+      "reason": "Exact primary in the shared anatomical frame. Registered transverse companions isolate the true local apertures."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\selection.json",
+      "sha256": "8d2f4461c937b086b2ae09cc7e73601ef77b4242692e1c469a1f127c1707b6dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\strict\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.hmc",
+      "sha256": "2d0eefbf5e01e8e5bdf0017bef909486dfd339123c90d1a099f95232cf6df949"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.10d",
+      "sha256": "c3d2cc5fe9e11a317b7de7518690974548dc97eeea9cc7232ac0362a2d85e32d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.sdfb",
+      "sha256": "84aa053d8bad440da60f999cc55e61e30d322eda8891418576a7d6d46a0fc5fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.hmc",
+      "sha256": "2d0eefbf5e01e8e5bdf0017bef909486dfd339123c90d1a099f95232cf6df949"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\element.q42",
+      "sha256": "761f3900d149e74730e2b3ddf98ca78d713e43198833a17b42f506dfe25b8688"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.q42",
+      "sha256": "da18c5e760756039ff389f7a5f57c2aeb66c37aaa3a9a75a74e83919078a8e19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\preview\\front-view-assumed.png",
+      "sha256": "27a0922f216cdf164b567f22140bef58242b514aabd8621ce985c0739b90c027"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\preview\\side-view-assumed.png",
+      "sha256": "3fa7eb6456b02d9340fca9c58798286c6359f8bc38305d38fd816ab0703b08b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\preview\\three-quarter-view-assumed.png",
+      "sha256": "e3262217ecd424ddd8eba3aefc1d4908d306037fb6e37adbf15db5d9ac88012b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\whole-native-routes.json",
+      "sha256": "f5a47ef617ea3eb3d4a3825d32acf68df11d8c4f77433cfbbb1826647c7452f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\registered-regional-and-rig-anchors.json",
+      "sha256": "e97029689cd5efdf61583aed4de8885e094dac729d1a5e0073bdea5625420eb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\registered-wall-and-sphincter-tissues.json",
+      "sha256": "32c95dfa55663e33f8f70d95afab7839f5c9f6c452974921462eca69e8988958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\registered-uvj-offset.json",
+      "sha256": "c4ce79d3f3ffa83134f3559bb366cf22de14e5d7e82c4e0721cf5b73d6a2567b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\transverse-vesical-body-section-readback.json",
+      "sha256": "11f2b30031ff05f3ce015dae2726f7af874a37c34fff654f2249e79b5af16d08"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\transverse-external-sphincter-section-readback.json",
+      "sha256": "1ba2d3911b1be82f527977a27afcfd42c2f58de835429d5f7696df40443e1bec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\left-intramural-uvj-selected-section-readback.json",
+      "sha256": "af40e1f6652e1b908b76e9453262220cc1661e12964eb737bba70fedccf08118"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\right-intramural-uvj-selected-section-readback.json",
+      "sha256": "74e5e5de2a9a55113173723fc248dde519f8bc9b473a2af5384a96b77b4307dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\physical-transport-native-readback.json",
+      "sha256": "a9c27cb44a41a059d57622b98f7901a40921894edb1268c875e0090258d8f3e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\physical-obstructed-native-readback.json",
+      "sha256": "7ee2315fd04173971f80f892115f0e67d0bd3f57671c6e26dc65e985a57cb79c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\coaptation-registration.json",
+      "sha256": "fe6c24925e6b52bcc5ff93d53867e03c01a766f8492b2085a18b1036e0fc6034"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\whole-controls-receipt.json",
+      "sha256": "b54e6de9e9d3907e87d4b7f465baf8981c6021cbbd811ca242a02a24a22aa7d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\native-model-validation.json",
+      "sha256": "dca365c44435ca1b1efbf5e22e13d0be59041499f7fd44c8c00514a7f756f6a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\model-parameter-ledger.json",
+      "sha256": "b28537148a2933cb3e1f55a9b1c69104274c895dd7811e522009685d8312bfb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\preview\\review-receipt.json",
+      "sha256": "f0b1e27df8a2343a94c07c81b6e938bbd950a641cc1f67ae2b30d23da27cb938"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\dual-vault-ontology-readback.json",
+      "sha256": "00f9c3b3dad2a65f4253bc738eb0b4b157b3a52d811da96b968c0dbe83f3aed7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\anatomical-ontology-readback.json",
+      "sha256": "35a381b8ac943e9abb7a29df31f166dae8ad7f7f853f05d2539a04adfb6320d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\bilateral-uvj-boundary-comparison.json",
+      "sha256": "f4bfa53adf41e95533c7760a47422f7710cf5194eb9b26cd84d495debc15c6d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\element.n3",
+      "sha256": "d001b6a5e92fb7e7ede6b129540d659e316dfdb9f72a1ddd8e9adb4b2df1db49"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\element.shacl.ttl",
+      "sha256": "53472b4f4636ce14f99e7c64e4f9a4e6a7a8554b7792c6aa6b4cf5dc89771161"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\element.shex",
+      "sha256": "b4c634a3897a38d465f2bfaf2832d9de8f5127937ed650203a9691f0880bd8e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\left-intramural-uvj.10d",
+      "sha256": "8aca36da53984fc825b7309b37b7de476802c2b7da955dca5230d3826f03874f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\left-intramural-uvj.sdfb",
+      "sha256": "57bb6d5db28828a2f0f65da12cc80c167c709f84d988c38c8e17501df6d0036c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\manifest.q42.yaml",
+      "sha256": "c6f84ffc2c4e30df6406e821018f4a1c34e883fa9bd7d347fcb997e5386b4404"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\outlet-coaptation-control.10d",
+      "sha256": "82ee8234aaa83c3e3c2f66344b86a8adb2611d1a7eda81efe7fdfdb81dd028bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\outlet-coaptation-control.sdfb",
+      "sha256": "8d11182e6e52931f5bd306a279920f8488c364bcc921c0953219a20db3606ee0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\right-intramural-uvj.10d",
+      "sha256": "e30a833a76a237f40d8cfd3dcda3ef955ac3d1e93e4ffc11bc92e2b598f5d234"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\right-intramural-uvj.sdfb",
+      "sha256": "215cabf5f4e2cb9ec33bd74b475056c5925dced347ca5b5dead2015735198fd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\rules.n3",
+      "sha256": "64fd156ff1333e88a337a0420303f6f20f6ef290b0d9fc0dd01c71ce84ed799b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\transverse-external-sphincter.10d",
+      "sha256": "963553caca2b463aeb08c6f2fbcad221b1a58f01a8f793da00875d8b0476e2c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\transverse-external-sphincter.sdfb",
+      "sha256": "4e0ff116db8274c8c7a00554b5ebca97b842b99b23e49752f22145073def3550"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\transverse-vesical-body.10d",
+      "sha256": "23d25c62934130f3932aaf4c7b139c9ba2df937bb76f8d19444165aa79055c5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\transverse-vesical-body.sdfb",
+      "sha256": "91612d247739d56c22f1ab39e57b0e46326686940efdd6d20f623b6c470359ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\author.py",
+      "sha256": "1cac6ec6913aa84046bc20a6d24550f03ba084e226d001152a2da665fa1ede98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\detrusor-layers.vibe",
+      "sha256": "0309a658955a4cc81cdc6437772cc0f1055f5211a3ae96bfdf33e460d1559274"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\geometry.py",
+      "sha256": "9d54a35147caf30b919c463186139849cd7d9031343b7e2e2b1fe2e5082ba6c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\intact-whole.vibe",
+      "sha256": "de6d90dce45d4204a257b402797a27a0f91078e0ac01dd1a886b1ee92cdd9f57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\left-intramural-uvj.vibe",
+      "sha256": "030a1194ff88f4bf03cc7e1cb86eca78072bdcfc1b566adf24f4450b7e1e95f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\measure.py",
+      "sha256": "ec2c9a6adc4e1b1952411144473ca2412730e1cf80f0282439998df1b615e3de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\obstructed-outlet.vibe",
+      "sha256": "ccec579103be6aa0487cf725aca5198b46c31cd5d04f5d86926fb341ad17241c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\registered-controls.vibe",
+      "sha256": "d422fa53423aa6b0d4d483e5f0d4907019684d10dd9bcc8158c720fe516e8c52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\registered-uvj-cuts.vibe",
+      "sha256": "7587d2aa74dc8bb385d042c274591d9bea65e8eb114bf3180b72bbf4f0dfc8f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\right-intramural-uvj.vibe",
+      "sha256": "aebabc751944f4166c5368b100a6aa081c4d09dc62eb70943a46673e0dddeee3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\semantics.py",
+      "sha256": "c5eb2d7cf935d3da12d10ca8afabb087a30a449765051cbdfc6ef9224efaf3c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\tissue-landmarks.vibe",
+      "sha256": "2346a09eb02ecced2c5a5f25469bcfcf8c936518c3c254caba909d508877b75c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\transverse-external-sphincter.vibe",
+      "sha256": "b6df19452da18fce32dc2d56a09915d0dc88126f2e4a94755770001dd0c6bde0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\transverse-vesical-body.vibe",
+      "sha256": "8adfec00d5151b6529d0404db9325e987bd84f28b56cdc007175f3d984ed291f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\authoring\\uvj_sections.py",
+      "sha256": "7806c355d01c096469f3e07f1607809a3acf41cc58f4cd648e22fdfb578d3650"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\anatomical-ontology-readback.json",
+      "sha256": "35a381b8ac943e9abb7a29df31f166dae8ad7f7f853f05d2539a04adfb6320d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\coaptation-registration.json",
+      "sha256": "fe6c24925e6b52bcc5ff93d53867e03c01a766f8492b2085a18b1036e0fc6034"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\left-intramural-uvj-selected-section-readback.json",
+      "sha256": "af40e1f6652e1b908b76e9453262220cc1661e12964eb737bba70fedccf08118"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\physical-obstructed-native-readback.json",
+      "sha256": "7ee2315fd04173971f80f892115f0e67d0bd3f57671c6e26dc65e985a57cb79c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\physical-transport-native-readback.json",
+      "sha256": "a9c27cb44a41a059d57622b98f7901a40921894edb1268c875e0090258d8f3e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\registered-regional-and-rig-anchors.json",
+      "sha256": "e97029689cd5efdf61583aed4de8885e094dac729d1a5e0073bdea5625420eb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\registered-uvj-offset.json",
+      "sha256": "c4ce79d3f3ffa83134f3559bb366cf22de14e5d7e82c4e0721cf5b73d6a2567b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\registered-wall-and-sphincter-tissues.json",
+      "sha256": "32c95dfa55663e33f8f70d95afab7839f5c9f6c452974921462eca69e8988958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\right-intramural-uvj-selected-section-readback.json",
+      "sha256": "74e5e5de2a9a55113173723fc248dde519f8bc9b473a2af5384a96b77b4307dc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\transverse-external-sphincter-section-readback.json",
+      "sha256": "1ba2d3911b1be82f527977a27afcfd42c2f58de835429d5f7696df40443e1bec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\transverse-vesical-body-section-readback.json",
+      "sha256": "11f2b30031ff05f3ce015dae2726f7af874a37c34fff654f2249e79b5af16d08"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\whole-controls-receipt.json",
+      "sha256": "b54e6de9e9d3907e87d4b7f465baf8981c6021cbbd811ca242a02a24a22aa7d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\evidence\\whole-native-routes.json",
+      "sha256": "f5a47ef617ea3eb3d4a3825d32acf68df11d8c4f77433cfbbb1826647c7452f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\sections\\axial-trigone-ureteric-orifices.json",
+      "sha256": "2e7b8405bc6c1cac687c4d7551aec2441dbc48c55284724b76db1469ef3c3cac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\sections\\coronal-vesical-trigone-ureterovesical-junctions.json",
+      "sha256": "f49b99d82340c89846119e5b222825f01ebf10ede8e454615bab54cce733e754"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\sections\\left-intramural-uvj.json",
+      "sha256": "f6a1060bd4cf568a99cec9ad9cd93bc763229af2d2dcf2fa383e6315e51e1a01"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\sections\\midsagittal-bladder-neck-urethral-sphincters.json",
+      "sha256": "824ce23c511bcbc10e03e10a726badac7565e381d0d77ef8cdf9ade3852697af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\sections\\right-intramural-uvj.json",
+      "sha256": "d84020ea8a1b049080476ba4dff8efb568fd29bec2ec8261ba67616a6a8e56dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\sections\\transverse-external-sphincter.json",
+      "sha256": "85054e29faee7d6b767d401b084a97b37447a8c44440078f9a108252708fb5c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\sections\\transverse-vesical-body.json",
+      "sha256": "67f750bf8f88877ec22b6cd25e0485de22689855a01827a52776383a60907a2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\tissue\\bladder-neck-internal-sphincter.10d",
+      "sha256": "156269a0f76a744fd7e951e7054b850bb3a452cb6e3d45105d9a0e6782ed897f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\tissue\\detrusor-inner-longitudinal.10d",
+      "sha256": "de5549f419e45c1b120e851c49a4231a8a8f1183d35b7ca46dd17becb42f7137"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\tissue\\detrusor-middle-circular.10d",
+      "sha256": "b063307d045a043b77a4231d9312b3f9a01b93a8d831fc1b6c98a6f15d9e646b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\tissue\\detrusor-outer-longitudinal.10d",
+      "sha256": "4c359a16dc977eb96298e0feab217dac6a42519f25662a66c126b4d08959cb9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\tissue\\external-striated-sphincter.10d",
+      "sha256": "1a63286dbc0f2cbf56b902c94a10a927f5e2cb02c4e596043d11ea37e4e48332"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\tissue\\left-waldeyer-sheath.10d",
+      "sha256": "6002382e32f9641d6b077fd34ece9c3767b974cd3eac33f9b62b100e1e2cf516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\export\\tissue\\right-waldeyer-sheath.10d",
+      "sha256": "69410383baa9a62fb7c17c7c1e1c257cfead77603b8091b6020aa8f1b05844ab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.q42-broadMatch.log",
+      "sha256": "002b4d1b425561a5ddc2af43e84e1ec6333335382cec12c26a1a9b70452210ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.q42-compile.log",
+      "sha256": "a93e14e6a6751d8fe51e87a2226948341b220b49b870810de49d9740f1914688"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2.q42-exactMatch.log",
+      "sha256": "500f353e32c24847a3546a13e9057c0bd29042a8864b8c1f289570597aeb98d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\element.q42-broadMatch.log",
+      "sha256": "c5f57c3d7ae49383a36dab5093454a254f83ed90c160e5b84725dd323df739d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\element.q42-compile.log",
+      "sha256": "7b59016a83baf5b4ac200fc7ca12d9f4fccee352d4aeb3446857abef0b1af93d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\element.q42-exactMatch.log",
+      "sha256": "d1672ee736e502c9abadc6afedf5c082e0fee84166e1787da9aeee3a92a42db0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\fma15900-label.log",
+      "sha256": "176188eacfa994f6272356ad9e4f8958e95a2800f2616fee6bf8c0f06fb406c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\fma15910-label.log",
+      "sha256": "cded6b490a3efa2ed0fc16b0a1d38c8f36ba5fab60c38c67b9aff9d29db3eee0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\fma19669-label.log",
+      "sha256": "8e5ca38d376a412dd71e4378f62cdf81640ceeb8f53cfe69bffe59dd9be24aa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\fma85274-label.log",
+      "sha256": "4157e409f072392e1e66632d5acc9ee68c61b1eb67e84e13f1af65a7263e323e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\fma9704-label.log",
+      "sha256": "6d44a22e533738f770c75b040e0d15e3cdb1628e4e6f5d1fd339a9c43831c2d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\UBERON_0000056-label.log",
+      "sha256": "a5fc9721c182f41021d67b201eed9977a4063ff3dfabf337b52684404ba736e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\UBERON_0001255-label.log",
+      "sha256": "99ce96f1e8d68beb8df25ab6fb4d40ffcf2394e3ecd37b406568231f4c568fa5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\UBERON_0001257-label.log",
+      "sha256": "5ef87c920c787ba54940c783d300c9655d7237f8b623879b6e6b700811fb3130"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\UBERON_0001334-label.log",
+      "sha256": "8834d31d5eca94535e3a574ae2a19921b342d22a6babdef557f264da60358e7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\semantics\\UBERON_0004919-label.log",
+      "sha256": "1e69d7ff8baedae7321c71d976c51e1c72ef818ec4c15acf3027c8235a259d48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\source.vibe",
+      "sha256": "23f1d48556edf1b502557f2ec40da2830e7fc1f865d3afd773a30e7129e1baf4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\produce.log",
+      "sha256": "e7afb40b43cb19ffba3b971b4f0efc5a9f1c428e47ed9eedcca746fb87848cfa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\reopen.log",
+      "sha256": "36c7eb3c8c9140bc53aea103c7c5c68b174a00634a9416ba5256b526e7abfac9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\verify.log",
+      "sha256": "50d9c839eda209856e5c7b2617a35eb00116e06e56b9744558949b2793e895ab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\elementVault-exactMatch.log",
+      "sha256": "d9567e8dc03bcb37ffb3f2ef7045380e59a9dfe2f64f2c4eae6881a5094a6927"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\elementVault-broadMatch.log",
+      "sha256": "0b09c53bf40c7b0612da32e157b0632bf7788c7f3d06f9040f0721ecf1558fae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\structureVault-exactMatch.log",
+      "sha256": "a3cf6722f386fda08f2dc8e20707513c06a88b8ba4553793a7565bb6651714d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\canonical\\structureVault-broadMatch.log",
+      "sha256": "d385e75e3a396d34bbd00191505d9cb66506702dfa439904c859a6d00553e8d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\registered-uvj-transverse-offset\\native.hmc",
+      "sha256": "1d444f42f17cfe402cc29c99bba6c857e78bb91ad46128585b67edbbe2f28981"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3\\native-trigone\\registered-uvj-transverse-offset\\source.vibe",
+      "sha256": "7587d2aa74dc8bb385d042c274591d9bea65e8eb114bf3180b72bbf4f0dfc8f8"
+    }
+  ]
+}

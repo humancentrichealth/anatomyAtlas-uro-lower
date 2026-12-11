@@ -1,0 +1,9 @@
+{
+  "job": "URO-LOWER",
+  "assetId": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-urinary-bladder-detrusor-trigone-bilateral-intramural-ureterovesical-junctions-internal-external-sphincters-and-urethral-tract-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Adult female lower urinary tract with bilateral anatomical distal and intramural ureters entering a continuous trigonal bladder, representative contiguous detrusor layers, Waldeyer sheath regions, smooth bladder-neck closure zone, a striated urethral sphincter, and actual open passage to the meatus.",
+  "openScope": "Synthetic teaching geometry with separately scoped fine fields for both UVJs and the urethral outlet. Whole-field margins are sampling clearances. One external shortcut stays sign-positive on the coarse lattice and is rejected by four actual tissue intersections. The registered coaptation changes only the selected outlet segment. Valve competence, pressure flow, dynamic continence, and clinical morphometry remain outside the verified scope. Clinical release remains held.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave80\\uro-lower-vesicourethral-r3"
+}

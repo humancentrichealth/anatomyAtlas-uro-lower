@@ -1,0 +1,38 @@
+requires [capability("capability.invoke")];
+let e_uro_lower_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-0.06248, -0.06114, -0.04098],
+    voxel_size: 0.01562,
+    grid_dims: [1, 1, 1],
+    epoch_s: 1700000000.0,
+    constitutive: {
+        epsilon_r: 56.4,
+        mu_r: 1.0,
+        conductivity_s_per_m: 0.88,
+        model: "Gabriel-Gabriel-4-Cole-Cole",
+        label: "human_renal_corticomedullary_and_urothelial_tissue"
+    },
+    dipoles: [
+        {
+            position: [0.0, 0.00134, 0.0215],
+            current_dipole_moment_a_m: [0.0008, -0.0012, 0.0005],
+            carrier_hz: 0.12,
+            potential_v: 0.0003,
+            label: "ureteric_peristaltic_smooth_muscle_dipole"
+        }
+    ],
+    sources: [
+        { position: [0.0, 0.02009, 0.0465], e_amplitude: [0.45, 0.09, 0.05], wavelength_nm: 542.0, phase: 0.0, stokes: [0.14, 0.03, 0.01] },
+        { position: [0.0, -0.01741, 0.0465], e_amplitude: [0.40, 0.08, 0.04], wavelength_nm: 577.0, phase: 0.25, stokes: [0.12, 0.02, 0.01] },
+        { position: [0.01875, 0.00134, 0.04025], e_amplitude: [0.82, 0.11, 0.06], wavelength_nm: 970.0, phase: 0.50, stokes: [0.09, 0.01, 0.0] },
+        { position: [-0.01875, 0.00134, 0.04025], e_amplitude: [0.60, 0.09, 0.04], wavelength_nm: 1450.0, phase: 0.75, stokes: [0.05, 0.0, 0.0] }
+    ]
+});
+let e_uro_lower_ver = capability.invoke("hypermedia.electromagnetics.verify_emf", { emf: e_uro_lower_emf });
+let e_uro_lower_memf = capability.invoke("hypermedia.surface.bind_emf_material_10d", {
+    material_id: 1,
+    emf_digest_blake3: e_uro_lower_ver.index_digest_blake3,
+    validity_mask: 31,
+    epistemic_class: "BIOPHYSICAL_PROSPECT",
+    default_standpoint: "HumanPhotopicD65"
+});
+let mut asset = { files: [ { key: "uro-lower-v4.emf", resource: e_uro_lower_emf }, { key: "uro-lower.memf", resource: e_uro_lower_memf.binding } ] };
